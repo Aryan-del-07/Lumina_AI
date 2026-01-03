@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lumina Books - AI Book Marketplace",
+  "description": "A next-generation social marketplace for book lovers featuring AI-powered book analysis, smart search grounding, and a literary chatbot.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
